@@ -1,0 +1,18 @@
+{
+  "name": "stone-expert-designer",
+  "version": "0.1.0",
+  "description": "Stone 设计专家能力：界面呈现与交互方案、设计力度 L0–L3、深层手艺（尺度/状态时序/WCAG 2.2/主题/性能感知）、症状处方、AI 交互（HAX 18 条）、实现前设计件评审（独立档位）、设计经验沉淀回路。",
+  "author": "shitao",
+  "license": "MIT",
+  "keywords": [
+    "stone",
+    "stone-expert-designer",
+    "设计",
+    "UI/UX",
+    "呈现",
+    "评审",
+    "设计力度",
+    "知识库",
+    "沉淀"
+  ]
+}

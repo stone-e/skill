@@ -1,0 +1,14 @@
+{
+  "name": "stone-expert-map",
+  "version": "0.1.0",
+  "description": "Stone 专家能力索引：按症状/阶段路由到 stone-expert-* 技能、方法文档与顺序，标明不适用边界。",
+  "author": "shitao",
+  "license": "MIT",
+  "keywords": [
+    "stone",
+    "stone-expert-map",
+    "索引",
+    "路由",
+    "专家能力"
+  ]
+}

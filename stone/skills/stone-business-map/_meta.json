@@ -1,0 +1,14 @@
+{
+  "name": "stone-business-map",
+  "version": "0.1.0",
+  "description": "Stone 业务领域索引：业务域/触发词 → 项目指针（ui-spec、docs/design、术语），只放指针不放内容。",
+  "author": "shitao",
+  "license": "MIT",
+  "keywords": [
+    "stone",
+    "stone-business-map",
+    "业务索引",
+    "项目指针",
+    "设计规范"
+  ]
+}

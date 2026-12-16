@@ -1,0 +1,17 @@
+{
+  "name": "stone-main-push-push",
+  "version": "0.1.0",
+  "description": "Stone 专家能力体系总纲与唯一入口：分诊路由、何时用/不用 map、loop 与复核分级、汇报与沉淀规则。",
+  "author": "shitao",
+  "license": "MIT",
+  "keywords": [
+    "stone",
+    "stone-main",
+    "总纲",
+    "专家能力体系",
+    "分诊",
+    "loop",
+    "汇报",
+    "沉淀"
+  ]
+}

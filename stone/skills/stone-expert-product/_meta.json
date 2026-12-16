@@ -1,0 +1,16 @@
+{
+  "name": "stone-expert-product",
+  "version": "0.1.0",
+  "description": "Stone 产品专家能力：现象归因（七步推导链、原则库 P1–P14）、信息架构/交互设计件五件套、AI 功能产品判断（该不该做、边界、核对与兜底）。",
+  "author": "shitao",
+  "license": "MIT",
+  "keywords": [
+    "stone",
+    "stone-expert-product",
+    "产品",
+    "信息架构",
+    "交互设计",
+    "需求归因",
+    "设计件"
+  ]
+}

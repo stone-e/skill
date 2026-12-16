@@ -1,0 +1,23 @@
+{
+  "name": "stone",
+  "version": "0.1.0",
+  "description": "Stone 专家能力体系：stone-main-push-push 总纲 + expert/business 双 map + 可加载的专家能力技能（产品、设计）。",
+  "entry": "stone-main-push-push",
+  "skills": [
+    "stone-main-push-push",
+    "stone-expert-map",
+    "stone-business-map",
+    "stone-expert-product",
+    "stone-expert-designer"
+  ],
+  "install": {
+    "source": "skills/*",
+    "targets": [
+      "~/.claude/skills",
+      "~/.agents/skills"
+    ],
+    "note": "只安装 skills/ 下的技能目录；包说明、docs、package.json 不进技能发现路径。"
+  },
+  "author": "shitao",
+  "license": "MIT"
+}

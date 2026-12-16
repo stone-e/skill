@@ -414,8 +414,8 @@ context.json ──读取──→ 驾驶舱 HTML（渲染展示）
 
 ### 6.1 通用要求
 
-- 所有 HTML 文件**零外部依赖**（CSS/JS/SVG 全部内联）
-- 使用共享样式：`references/html-assets/nima-*.css`
+- 所有 HTML 文件**零外部依赖**（CSS/JS/SVG 全部内联；样式写在模板 `<style>` 内）
+- 以 `references/html-templates/` 下对应模板为起点（模板已内联样式与主题变量）
 - 浏览器打开后自动用系统默认浏览器预览
 - 打印友好（`@media print` 优化）
 - 暗色/亮色主题自适应
@@ -472,11 +472,10 @@ context.json ──读取──→ 驾驶舱 HTML（渲染展示）
 | 资源 | 说明 |
 |------|------|
 | `references/phases/` | 13 个阶段细则（按需加载） |
-| `references/html-templates/` | 12 个 HTML 文档模板 + 1 个 _keywords-deprecated（废弃参考） |
-| `references/templates/` | 通用模板（context.json、dot-env.json） |
-| `references/html-assets/` | 共享 CSS/JS/SVG 资源（预留） |
+| `references/html-templates/` | 10 个在用 HTML 模板（dashboard / requirement / analysis / design / prototype / code-snippet / simple / summary / feedback / quick）+ `context.json` 结构模板；`_keywords-deprecated.html` 为废弃参考（关键词只存 context.json） |
+| `references/templates/` | 通用模板（`dot-env.json`） |
 | `references/coding-standards.md` | 增量编码规范 |
-| `references/examples/` | 完整填写示例（使用后完善） |
+| `references/examples/` | 完整填写示例（20260701-StickyNote 全流程） |
 | `{storyWorkspace}/.env.json` | 跨需求共享的项目环境信息（运行时生成） |
 
 ---
