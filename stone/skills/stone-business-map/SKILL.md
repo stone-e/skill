@@ -5,6 +5,7 @@ description: Stone 业务领域索引：把业务域/项目触发词映射到项
 
 # Stone 业务领域索引
 
+> 所属：Stone 技能包（5 个技能同级平铺：stone-main-push-push / stone-expert-map / stone-business-map / stone-expert-product / stone-expert-designer；包结构与导入见 `stone-main-push-push/SKILL.md` 第〇节）。
 > 只放指针：业务域 → 触发词 → 项目路径 → 适用范围。不放规范内容副本（内容在项目文件里维护，指针随项目变）。
 > 新增行须有真实项目、触发词、稳定指针路径（见 `stone-main-push-push/references/growth.md`）。路径失效时报告并清理。
 

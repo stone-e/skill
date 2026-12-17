@@ -5,6 +5,7 @@ description: Stone 设计专家能力：把产品设计件或现有页面翻译�
 
 # Stone 设计专家
 
+> 所属：Stone 技能包（5 个技能同级平铺：stone-main-push-push / stone-expert-map / stone-business-map / stone-expert-product / stone-expert-designer；包结构与导入见 `stone-main-push-push/SKILL.md` 第〇节）。
 > 专业域：设计——管「怎么呈现、怎么操作、投入多少设计力度」。管「是什么、为什么、信息怎么组织」是 `stone-expert-product`；项目皮肤规范与项目设计资产查 `stone-business-map` 与项目 `docs/ui-spec/`、`docs/design/`。
 > 本文件是入口（立场 + 导航 + 交付契约）；方法文档在 `references/`，按阶段只读当前需要的一份。
 

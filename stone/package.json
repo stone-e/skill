@@ -16,7 +16,8 @@
       "~/.claude/skills",
       "~/.agents/skills"
     ],
-    "note": "只安装 skills/ 下的技能目录；包说明、docs、package.json 不进技能发现路径。"
+    "note": "5 个技能平铺在同级目录（skills/*）；导入 stone-main-push-push 时把同级所有 stone-* 技能目录一并导入/链接到技能库，保持平铺；README/docs/package.json 不进技能发现路径。",
+    "layout": "flat-siblings"
   },
   "author": "shitao",
   "license": "MIT"

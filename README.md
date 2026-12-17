@@ -63,6 +63,7 @@ Stone 体系说明：包级说明见 [`stone/README.md`](stone/README.md)，设�
 
 ## 安装与维护
 
-- 安装：stone 包只把 `stone/skills/*` 逐个链接/复制到各 harness 的技能目录（如 `~/.claude/skills`、`~/.agents/skills`），不要链接整个包目录；`nima-dev-plus/` 整个技能目录安装。
+- **导入整套（stone）**：对 Agent 说「导入/安装 stone 的 main 技能」即可——`stone-main-push-push/SKILL.md` 第〇节写了包架构与兄弟位置（其他 4 个技能在 `../stone-*` 同级目录），Agent 会把 5 个 `stone-*` 技能目录一并链接/复制到目标技能库（`~/.claude/skills/`、`~/.agents/skills/` 等），平铺同级：`<技能库>/<技能名>/SKILL.md`。只装 `stone/skills/*` 下的技能目录，不要链接整个包目录。
+- **`nima-dev-plus/`**：整个技能目录安装（`SKILL.md` + `_meta.json` + `references/`）。
 - 修改技能前先读对应 `README.md` 与 `docs/`；改内容前确认不是运行时数据。
 - 不自动提交 Git，除非 owner 明确要求。

@@ -5,6 +5,7 @@ description: Stone 专家能力索引：按症状/阶段把任务路由到对应
 
 # Stone 专家能力索引
 
+> 所属：Stone 技能包（5 个技能同级平铺：stone-main-push-push / stone-expert-map / stone-business-map / stone-expert-product / stone-expert-designer；包结构与导入见 `stone-main-push-push/SKILL.md` 第〇节）。
 > 加载链：入口/提示词 → `stone-main-push-push`（分诊与加载分级）→ 本表 → `stone-expert-*` 的 `SKILL.md` → 当前阶段 1 份 `references/`。本表只做路由：触发问句/症状 → 专家技能 → 入口方法文档 → 顺序/不适用。「读哪份文档」列统一写 `技能名/references/文档.md`，可直接定位。不放方法内容；新增行须有准入（见 `stone-main-push-push/references/growth.md`）。
 
 ## 一、路由表

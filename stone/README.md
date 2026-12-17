@@ -51,7 +51,29 @@ stone-main-push-push        唯一入口总纲：怎么工作（路由规则 / l
 
 ## 四、安装与维护
 
-- 安装：把本包 `skills/*` 逐个链接/复制到各 harness 的技能目录（`~/.claude/skills`、`~/.agents/skills` 等）；**只装 `skills/*`**，包说明、`docs/`、`package.json` 不进技能发现路径。
-- 新增技能：先加进 `package.json` 的 `skills` 与 `stone-expert-map` 路由表，再写目录。
+### 整包结构（相对位置）
+
+5 个技能**全部平铺在 `skills/` 同一级**，互为兄弟目录；仓库里 `skills/` 的上一级是包根（含 `README.md`、`package.json`、`docs/`），安装进技能库后 5 个目录同样平铺在技能库根下：
+
+```
+stone/                             # 包根（仅仓库有：README.md / package.json / docs/）
+└── skills/                        # 安装时映射为 <技能库根>/（如 ~/.claude/skills/）
+    ├── stone-main-push-push/      # 入口总纲（SKILL.md 第〇节写了包架构与导入指引）
+    ├── stone-expert-map/          # 专业路由
+    ├── stone-business-map/        # 业务指针
+    ├── stone-expert-product/      # 产品专家
+    └── stone-expert-designer/     # 设计专家
+```
+
+### 导入整套
+
+- 对 Agent 说「导入/安装 stone 的 main 技能」即可：main 的 `SKILL.md` 第〇节会告诉它其他 4 个技能在同级目录 `../stone-*`，把 5 个 `stone-*` 目录**一并**导入/链接到目标技能库（`~/.claude/skills/`、`~/.agents/skills/` 等），保持平铺同级：`<技能库>/<技能名>/SKILL.md`。
+- **只装 `skills/*` 下的 5 个技能目录**；包说明 `README.md`、`docs/`、`package.json` 不进技能发现路径。
+- 不要只装 `stone-main-push-push`：main 的加载链依赖 2 个 map 与对应 expert，缺了会断在「查无匹配」。
+- 校验：5 个技能目录都在（各有 `SKILL.md`、`_meta.json`、`README.md`）；`stone-expert-map` 的路径引用可解析。
+
+### 维护
+
+- 新增技能：先加进 `package.json` 的 `skills` 与 `stone-expert-map` 路由表，再写目录（并与其余技能同级平铺）。
 - 技能正文（`SKILL.md` 与 `references/`）是只读方法模板；运行时经验写入个人库/项目资产，不回写技能目录。
 - 改内容先看 [docs/architecture.md](docs/architecture.md)；命名规范见同文档第三节。

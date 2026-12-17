@@ -5,6 +5,7 @@ description: Stone 产品专家能力：把具体界面现象、抱怨或需求�
 
 # Stone 产品专家
 
+> 所属：Stone 技能包（5 个技能同级平铺：stone-main-push-push / stone-expert-map / stone-business-map / stone-expert-product / stone-expert-designer；包结构与导入见 `stone-main-push-push/SKILL.md` 第〇节）。
 > 专业域：产品——管「是什么、为什么、信息怎么组织」。管「怎么呈现、怎么操作」是 `stone-expert-designer`；项目皮肤规范（`docs/ui-spec`）与项目事实查 `stone-business-map`。
 > 本文件是入口（立场 + 导航 + 交付契约）；方法文档在 `references/`，按阶段只读当前需要的一份。
 

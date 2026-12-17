@@ -6,7 +6,25 @@ description: Stone 专家能力体系总纲与唯一入口：先分诊再按需�
 # Stone 总纲（push-push）
 
 > 唯一入口总纲：回答「怎么工作」，不承载任何专业知识。专业知识在 `stone-expert-*`，项目事实在 `stone-business-*`，路由在两个 map。
-> 薄层：判断与跳转在本文件；细则读 `references/`。路径约定：本文档内 `references/...` 相对本技能根目录；跨技能写 `技能名/references/...`。
+> 薄层：判断与跳转在本文件；细则读 `references/`。路径约定：本文档内 `references/...` 相对本技能根目录；跨技能写 `技能名/references/...`，即同级技能目录 `<技能库>/<技能名>/references/...`（相对本技能目录为 `../<技能名>/references/...`）。
+
+## 〇、技能包整体架构与相对位置（导入先读）
+
+本技能属于 **Stone 技能包**。包内共 5 个技能，**全部平铺在同一级目录**（互为兄弟目录，无嵌套）：
+
+```
+<技能库根 或 仓库 stone/skills/>/
+├── stone-main-push-push/     ← 本技能（唯一入口总纲）
+├── stone-expert-map/         ← 专业路由索引
+├── stone-business-map/       ← 业务指针索引
+├── stone-expert-product/     ← 产品专家能力
+└── stone-expert-designer/    ← 设计专家能力
+```
+
+- **兄弟位置**：其他 4 个技能就在本技能目录的上一级 `..` 里：`../stone-expert-map/`、`../stone-business-map/`、`../stone-expert-product/`、`../stone-expert-designer/`（各自都有 `SKILL.md`）。仓库中与安装进技能库后结构相同（安装时 5 个目录平铺在技能库根下）。
+- **包根**（仅仓库有）：`../..`（`stone/`），含 `README.md`、`package.json`（`skills` 列出 5 个技能）、`docs/`；这些不进技能发现路径。
+- **所属关系**：`stone-main-push-push`（总纲）→ `stone-expert-map` / `stone-business-map`（索引）→ `stone-expert-product` / `stone-expert-designer`（专家能力）。两个 expert 可单独加载，但 main 的加载链依赖 2 个 map 与对应 expert。
+- **导入整套**（被要求「安装/导入 main 技能」时）：① 先看本技能目录的上一级 `..`，找齐同级的其他 `stone-*` 目录；② 把 5 个 `stone-*` 技能目录**全部**复制/链接到目标技能库（如 `~/.claude/skills/`、`~/.agents/skills/`），保持平铺同级：`<技能库>/<技能名>/SKILL.md`；③ 只给到 main 单目录、没有兄弟时，回仓库 `stone/skills/` 取齐（按 `package.json` 的 `skills` 列表）；④ 校验 5 个目录都在、各有 `SKILL.md` 且 map 引用路径可解析。缺 map/expert 会让加载链断在「查无匹配」，所以默认**整套导入**；仅单独用某个 expert 时才可单装。
 
 ## 一、体系地图
 

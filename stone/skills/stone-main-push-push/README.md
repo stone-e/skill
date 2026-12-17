@@ -2,6 +2,12 @@
 
 Stone 专家能力体系的总纲与唯一入口：回答「怎么工作」，不承载专业知识。
 
+## 技能包与相对位置
+
+本技能属于 Stone 技能包：5 个技能同级平铺（`stone-main-push-push` / `stone-expert-map` / `stone-business-map` / `stone-expert-product` / `stone-expert-designer`）。从本技能目录看，其他 4 个技能在 `../<技能名>/`；仓库包根（`README.md`、`package.json`、`docs/`）在 `../..`；安装进技能库后 5 个目录同样平铺在技能库根下。
+
+**导入整套**：被要求「安装/导入 main 技能」时，先看 `..` 里是否有其他 `stone-*` 目录 → 把 5 个技能目录全部复制/链接到目标技能库（`<技能库>/<技能名>/SKILL.md`）→ 校验 5 个目录齐全。缺 map/expert 会让加载链断在「查无匹配」。
+
 ## 加载链中的位置
 
 ```
