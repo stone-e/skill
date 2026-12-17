@@ -16,7 +16,7 @@ stone-main-push-push        唯一入口总纲：怎么工作（路由规则 / l
 
 设计原则（详见 [docs/architecture.md](docs/architecture.md)）：
 
-- **一个 agent + 可加载的判断镜片**，不常驻角色人格；没有"团队成员"，只有"这一刻加载哪副镜片"。
+- **技能模式，不是预置身份子代理模式**：专家是可加载的方法技能（`SKILL.md` + `references/`），不是预先定义身份的子代理；没有"团队成员"，只有"这一刻加载哪副镜片"。详见 [docs/architecture.md](docs/architecture.md) 第一节。
 - **契约先于协作**：交付契约（产物形态、结论形态、落点）写在专家技能里，不依赖跨 agent 通信。
 - **知识按稳定性分层**：expert 是跨项目方法（稳定，随仓库分发）；business 是项目事实（易变，只放指针）；map 是路由（极薄，可维护）。
 - **独立性是手段不是编制**：客观门禁 + 高风险交付的 fresh-context 复核，平时不要第二个 agent。

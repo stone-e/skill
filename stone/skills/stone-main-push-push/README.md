@@ -2,6 +2,8 @@
 
 Stone 专家能力体系的总纲与唯一入口：回答「怎么工作」，不承载专业知识。
 
+> 本体系是**技能模式**：专家 = 按需加载的方法技能（判断镜片），不是预置身份的子代理；主 agent 仍是通用 agent，派发子代理时技能随提示词走（可选）。对照见包文档 `docs/architecture.md` 第一节。
+
 ## 技能包与相对位置
 
 本技能属于 Stone 技能包：5 个技能同级平铺（`stone-main-push-push` / `stone-expert-map` / `stone-business-map` / `stone-expert-product` / `stone-expert-designer`）。从本技能目录看，其他 4 个技能在 `../<技能名>/`；仓库包根（`README.md`、`package.json`、`docs/`）在 `../..`；安装进技能库后 5 个目录同样平铺在技能库根下。
@@ -29,6 +31,7 @@ Stone 专家能力体系的总纲与唯一入口：回答「怎么工作」，�
 | `references/loop-protocol.md` | 阶段与门禁、loop 节奏（继续/收敛/停下问 owner/回退）、验证与 fresh-context 复核分级、上下文纪律、终止条件 |
 | `references/reporting.md` | 沟通/汇报标准：四类信息与四问、先判断后汇报、具体四要素、翻译五步法、抽象词黑名单、读者测试、惜字规则、汇报模板、自检 |
 | `references/growth.md` | 三层沉淀与晋升链、三闸、晋升与退役、技能与 map 准入、审计 |
+| `references/dispatch.md` | 子代理派发（work tool，可选建议）：何时附技能（专业判断类）与何时不必（调研/取证/常规执行）、提示词骨架、复核型子代理建议、常见误用 |
 
 ## 关键约定
 

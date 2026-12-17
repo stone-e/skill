@@ -38,6 +38,8 @@
 
 `stone-expert-designer/references/review-design.md` 是评审档位：产出者不得给自己出 PASS；实现前关口与高风险交付按上表起独立复核。
 
+**子代理/worker 派发（可选）**：主 agent 自发开子代理时，若子任务用得上专业判断，可参考 `references/dispatch.md` 附技能指针与交付期望；纯调研/取证/常规执行不必附技能。复核型子代理建议只给交付物与标准，不给结论。
+
 ## 四、上下文纪律
 
 - 结论先外化再继续：`plan.md`（当前阶段/决定/未决）、`artifacts/`（产出物、journal、证据）。
